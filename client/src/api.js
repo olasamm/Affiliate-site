@@ -19,6 +19,7 @@ export const setAuthHeader = (token) => {
   } else {
     delete api.defaults.headers.common['Authorization'];
     localStorage.removeItem('token');
+    
   }
 };
 
